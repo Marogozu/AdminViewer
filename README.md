@@ -56,7 +56,7 @@ El monitoreo de GPU está disponible **solo para tarjetas NVIDIA**, ya que utili
 ## 1. Clonar el repositorio
 
 ```bash
-git clone https://github.com/tu-usuario/tu-repositorio.git
+git clone https://github.com/Marogozu/AdminViewer
 ```
 
 ## 2. Ejecutar OpenHardwareMonitor
